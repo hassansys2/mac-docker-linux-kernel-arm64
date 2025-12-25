@@ -1,0 +1,29 @@
+.DS_Store
+.idea/
+.vscode/
+
+# Local environment overrides
+.env
+docker-compose.override.yml
+
+# Kernel and BusyBox source trees (cloned during setup)
+linux/
+busybox/
+
+# Kernel build output
+out/
+
+# Generated initramfs archive
+initramfs.cpio.gz
+
+# Installed BusyBox files inside initramfs (keep our custom init script)
+initramfs/*
+!initramfs/init
+
+# Compiler/cache artifacts
+ccache/
+.ccache/
+
+# Logs and temporary files
+*.log
+tmp/
