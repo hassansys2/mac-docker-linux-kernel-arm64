@@ -6,11 +6,10 @@ services:
     container_name: kernel-builder
     working_dir: /work
     volumes:
-      # - ./linux:/work/linux
-      # - ./out:/work/out
+      - ./:/work
+      - linux-kernel-source:/linux-kernel-source
       # Optional but recommended: ccache speedup across rebuilds
       - kernel-ccache:/ccache
-      - ./:/work
     environment:
       - CCACHE_DIR=/ccache
       - CCACHE_MAXSIZE=10G
@@ -19,3 +18,4 @@ services:
 
 volumes:
   kernel-ccache:
+  linux-kernel-source:

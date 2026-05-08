@@ -27,3 +27,11 @@ ccache/
 # Logs and temporary files
 *.log
 tmp/
+
+# Compiled init binaries (build outputs, not source)
+minimal_init/init
+minimal_shell_init/init
+
+# Additional initramfs archives
+minimal_init.cpio.gz
+my_init.cpio.gz
